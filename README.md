@@ -1,16 +1,28 @@
-(WIP)
+<img width="1640" height="443" alt="image" src="https://i.postimg.cc/QCXmJTtk/J_2.png" />
+<p align="center">
+ ೄ݀ clerk/pluto
+  <br>
+ꆭ  14 bodily ─  he they 𝄢
+   <br>
+  (  ⑅ˊ ། ິ ` ) coll sngl
+  <br>
+<a href="https://rentry.co/dustyfields" target="_blank" title="for more info">... for more info.</a>
+  <br>
+︶ ྀ︶ ྀ︶ ྀ︶ ྀ︶ ྀ︶ ྀ
+<br>
+ ֹೃ tonetags needed
+<br>
+please be direct with us
+<br>
 
-Medically recgonized with Tics, 
+  <br>
+ dni: wss, 
+  <br>
 
-Talking to a psychologist about disorders we are pretty sure we have!;
-AUDHD, BPD, DID, + others
-
-We are collectively a fictionkin, which affects us just as much as being a system is.
-
-We tend to hang around the MCYT Hill, rarely in other areas.
-
+  <br>
 (Hall of shame): 
-
+<br>
 <img width="337" height="45" alt="image" src="https://i.postimg.cc/nrkdy15Y/FIRST_COMPLAINT_ON_PONYTOWN.png" />
 
-<alt="image" src="https://i.postimg.cc/FRbGSZ90/J_1.gif" />
+</p>
+<img width="1640" height="664" alt="image" src="https://i.postimg.cc/FRbGSZ90/J_1.gif" />
