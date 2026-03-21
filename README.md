@@ -15,8 +15,18 @@
 please be direct with us
 <br>
 
+ <br>
+if we are friends with someone problematic we WANT TO KNOW!
+ <br>
+ dont act like we support them because most if not all of the time?
+ <br>
+ we dont.
+ <br>
+ 
   <br>
- dni: wss, 
+ dni: wss, proships/darkships, pro endo, racists, bigots
+ <br>
+ people who hate on pagans & religion
   <br>
 
   <br>
