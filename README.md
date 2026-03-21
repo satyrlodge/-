@@ -12,3 +12,5 @@ We tend to hang around the MCYT Hill, rarely in other areas.
 (Hall of shame): 
 
 <img width="337" height="45" alt="image" src="https://i.postimg.cc/nrkdy15Y/FIRST_COMPLAINT_ON_PONYTOWN.png" />
+
+<alt="image" src="https://i.postimg.cc/FRbGSZ90/J_1.gif" />
